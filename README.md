@@ -6,10 +6,12 @@ Step 1. Download the "[chrome-offline-installer.cmd](https://github.com/quickfev
 
 Step 2. Run the file, It should download the latest Google Chrome Browsers offline insaller and save in the same folder.
 
-![image](https://user-images.githubusercontent.com/81424680/112862551-83488800-90d3-11eb-8818-caccc909a6ef.png)
+<img width="2350" height="1226" alt="image" src="https://github.com/user-attachments/assets/beed3f79-7acd-4db0-8bd9-45a5a8155396" />
 
 It Downloads Chrome Browser 64-bit, 32-bit, and DMG versions.
 
-![image](https://user-images.githubusercontent.com/81424680/112862458-68761380-90d3-11eb-9a22-7390335e110b.png)
+
+<img width="2256" height="1272" alt="image" src="https://github.com/user-attachments/assets/8b1dda3f-960a-4a36-b95b-0dea6301607a" />
+
 
 Now use these files to install Google Chrome on your machines without an Internet connection.
