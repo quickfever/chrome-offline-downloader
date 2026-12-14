@@ -24,4 +24,4 @@ Use the downloaded files to install Google Chrome on machines without an interne
 
 ---
 
-Full guide: [quickfever.com/download-google-chrome-latest-version](https://quickfever.com/download-google-chrome-latest-version/)
+Full guide: [[quickfever.com/download-google-chrome-latest-version]([https://quickfever.com/download-google-chrome-latest-version/](https://quickfever.com/google-chrome-830879/))](https://quickfever.com/google-chrome-830879/)
