@@ -15,11 +15,12 @@ A single `.cmd` script (it calls PowerShell under the hood) that downloads the l
 
 **Step 2.** Run the file. It doesn't need admin rights — it will download the installer files into the same folder.
 
-<img width="2350" height="1226" alt="image" src="https://github.com/user-attachments/assets/beed3f79-7acd-4db0-8bd9-45a5a8155396" />
+<img width="1332" height="756" alt="explorer_7M8LF7Nl6D" src="https://github.com/user-attachments/assets/463d3cb7-52d0-453e-9aa7-123606f3e891" />
 
-<img width="2256" height="1272" alt="image" src="https://github.com/user-attachments/assets/8b1dda3f-960a-4a36-b95b-0dea6301607a" />
 
 Use the downloaded files to install Google Chrome on machines without an internet connection.
+
+<img width="1107" height="674" alt="explorer_cUQi3mjYYg" src="https://github.com/user-attachments/assets/df6244a8-e52a-4a16-af95-7354ee525f48" />
 
 ---
 
